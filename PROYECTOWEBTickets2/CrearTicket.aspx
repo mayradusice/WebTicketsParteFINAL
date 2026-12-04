@@ -10,7 +10,6 @@
             </div>
             <nav class="menu">
 
-                <a href="login.aspx">◉ Inicio</a>
                 <a href="Tickets.aspx" class="active">Tickets</a>
 
                 <asp:Button ID="btnVolver" runat="server" Text="← Volver" CssClass="btn-get-started" OnClientClick="history.back(); return false;" />
@@ -67,20 +66,20 @@
                         <div class="form-group">
                             <label>Prioridad</label>
                             <asp:DropDownList ID="ddlPrioridad" runat="server" CssClass="input-ticket" ClientIDMode="Static">
-                                <asp:ListItem Text="Alta" Value="Alta" />
-                                <asp:ListItem Text="Media" Value="Media" />
-                                <asp:ListItem Text="Baja" Value="Baja" />
+                            <asp:ListItem Text="Alta" Value="3" />
+                            <asp:ListItem Text="Media" Value="2" />
+                            <asp:ListItem Text="Baja" Value="1" />
                             </asp:DropDownList>
                         </div>
                     </div>
 
                     <div class="ticket-actions">
                         <div class="actions-top">
-                            <asp:Button ID="btnGuardarTicket" runat="server" Text="Guardar Ticket" CssClass="btn-ticket-primary" />
-                            <asp:Button ID="btnBuscarTicket" runat="server" Text="🔍 Buscar Ticket" CssClass="btn-ticket-outline" CausesValidation="false" />
+                            <asp:Button ID="btnGuardarTicket" runat="server" Text="Guardar Ticket" CssClass="btn-ticket-primary" OnClick="btnGuardarTicket_Click"  />
+                            <asp:Button ID="btnBuscarTicket" runat="server" Text="🔍 Buscar Ticket" CssClass="btn-ticket-outline" CausesValidation="false" OnClick="btnBuscarTicket_Click" />
                         </div>
                         <div class="actions-bottom">
-                            <asp:Button ID="btnActualizarTicket" runat="server" Text="↻ Actualizar Ticket" CssClass="btn-ticket-dark" />
+                            <asp:Button ID="btnActualizarTicket" runat="server" Text="↻ Actualizar Ticket" CssClass="btn-ticket-dark" OnClick="btnActualizarTicket_Click" />
                         </div>
                     </div>
                 </div>
@@ -103,10 +102,10 @@
                             <div class="form-group">
                                 <label>Estado</label>
                                 <asp:DropDownList ID="ddlEstado" runat="server" CssClass="input-ticket">
-                                    <asp:ListItem Text="Nuevo" Value="Nuevo" />
-                                    <asp:ListItem Text="En Proceso" Value="En Proceso" />
-                                    <asp:ListItem Text="Resuelto" Value="Resuelto" />
-                                </asp:DropDownList>
+                                <asp:ListItem Text="Abierto" Value="1" />
+                                <asp:ListItem Text="En Proceso" Value="2" />
+                               <asp:ListItem Text="Resuelto" Value="3" />
+                               </asp:DropDownList>
                             </div>
 
                             <div class="form-group">

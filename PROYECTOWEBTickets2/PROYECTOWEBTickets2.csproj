@@ -67,25 +67,38 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="AtenderTicket.aspx" />
     <Content Include="Clientes.aspx" />
     <Content Include="Configuracion.aspx" />
     <Content Include="CrearTicket.aspx" />
     <Content Include="CSS.css" />
     <Content Include="img\Captura de pantalla 2026-11-19 170631.png" />
+    <Content Include="img\Captura de pantalla 2026-11-29 231646.png" />
+    <Content Include="img\Captura de pantalla 2026-11-30 113811.png" />
     <Content Include="img\descarga %2826%29.jpg" />
     <Content Include="img\descarga %2829%29.jpg" />
     <Content Include="img\its a floating motion.jpg" />
+    <Content Include="img\TICKETmeta.jpeg" />
     <Content Include="Inicio.aspx" />
     <Content Include="Login.aspx" />
     <Content Include="MenuPrincipal.aspx" />
     <Content Include="MenuPrincipalAgente.aspx" />
     <Content Include="MenuPrincipalCliente.aspx" />
     <Content Include="NuevaCuenta.aspx" />
+    <Content Include="RecuperarContraseña.aspx" />
+    <Content Include="SeguimientoCliente.aspx" />
     <Content Include="Tickets.aspx" />
     <Content Include="Usuarios.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AtenderTicket.aspx.cs">
+      <DependentUpon>AtenderTicket.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AtenderTicket.aspx.designer.cs">
+      <DependentUpon>AtenderTicket.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Clientes.aspx.cs">
       <DependentUpon>Clientes.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -150,6 +163,20 @@
       <DependentUpon>NuevaCuenta.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecuperarContraseña.aspx.cs">
+      <DependentUpon>RecuperarContraseña.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RecuperarContraseña.aspx.designer.cs">
+      <DependentUpon>RecuperarContraseña.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SeguimientoCliente.aspx.cs">
+      <DependentUpon>SeguimientoCliente.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SeguimientoCliente.aspx.designer.cs">
+      <DependentUpon>SeguimientoCliente.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Site1.Master.cs">
       <DependentUpon>Site1.Master</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

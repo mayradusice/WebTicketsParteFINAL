@@ -276,13 +276,13 @@ namespace PROYECTOWEBTickets2
         protected global::System.Web.UI.WebControls.CompareValidator cvConfirmar;
 
         /// <summary>
-        /// Control btnGuardar.
+        /// Control btnRegistrar.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnGuardar;
+        protected global::System.Web.UI.WebControls.Button btnRegistrar;
 
         /// <summary>
         /// Control btnVolver.

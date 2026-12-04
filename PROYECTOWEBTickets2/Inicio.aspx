@@ -5,32 +5,40 @@
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
    
  
-    <header class="masthead">
-       
+     <header class="masthead-nuevo">
         <nav class="navbar-custom">
-            <a href="Inicio.aspx" class="navbar-brand">Sistema de soporte de Tickets</a>
+            <a href="Inicio.aspx" class="navbar-brand">
+                <span class="icono-logo"></span><strong> Sistema de Soporte de Tickets</strong>
+            </a>
             <div class="navbar-links">
-                <a href="#acerca">Acerca de</a>
-                <a href="#servicios">Servicios</a>
-                <a href="#dudas">Dudas</a>
+                <a href="#acerca"><strong>Acerca de</strong></a>
+                <a href="#servicios"><strong>Servicios</strong></a>
+                <a href="#dudas"><strong>Dudas</strong></a>
             </div>
         </nav>
 
-        
-        <div class="masthead-content">
-            <h1>Soporte de Tickets</h1>
-            <h2>Organiza y monitoriza todos los tickets para soporte técnico en un único lugar para priorizar los mensajes entrantes y aumentar al máximo la eficiencia.</h2>
+        <div class="hero-container">
             
-            <asp:Button ID="btnComenzar" runat="server" Text="Comenzar" CssClass="btn-get-started" OnClick="btnComenzar_Click" />
+            <div class="hero-texto">
+                <h1>Sistem<span class="texto-azul">Tickets</span></h1>
+                <h2><strong>Organiza y monitoriza todos los tickets para soporte técnico en un único lugar para priorizar los mensajes entrantes y aumentar al máximo la eficiencia.</strong></h2>
+                
+                <asp:Button ID="btnComenzar" runat="server" Text="Comenzar" CssClass="btn-get-started" OnClick="btnComenzar_Click" />
+            </div>
+
+           
+            <div class="hero-imagen">
+                <img src="img/TICKETmeta.jpeg"   alt="Ilustración Soporte de Tickets" />
+            </div>
         </div>
     </header>
-    <!-- APARTADO ACERCA DE -->
+   
 <section class="about-section" id="acerca">
     <div class="about-container">
         <h2>Acerca de Nosotros</h2>
         <p class="about-subtitle">
             Somos un sistema creado para que ninguna duda, queja o problema técnico se pierda. 
-            Convertimos cada mensaje en un ticket organizado, con prioridad y responsable.
+            Convertimos cada mensaje en un ticket organizado, con prioridad y seguridad.
         </p>
 
         <div class="about-cards">
@@ -66,7 +74,7 @@
                     <p>Ahorra tiempo a la hora de introducir datos, asignar tickets y etiquetar agentes utilizando la automatización de nuestro sistema.</p>
                 </div>
                 <div class="feature-image">
-                    <img src="img/Captura%20de%20pantalla%202026-11-19%20170631.png"  alt="Automatización de tareas" />
+                    <img src="img/Captura%20de%20pantalla%202026-11-30%20113811.png"  alt="Automatización de tareas" />
                 </div>
             </div>
 
@@ -97,7 +105,7 @@
 
             <div class="faq-list">
                 <details class="faq-item">
-                    <summary>¿Pra que sirve un sistema de soporte de Tickets?</summary>
+                    <summary>¿Para que sirve un sistema de soporte de Tickets?</summary>
                     <div class="faq-answer">
                       Sirve para registrar, organizar, asignar y dar seguimiento a preguntas, dudas o incidencias de clientes o empleados en un solo lugar, evitando que las consultas se pierdan. Convierte cada mensaje (de correo, chat, formulario o mensajería) en un registro con número, estado, prioridad y responsable hasta que se resuelve.
                     </div>

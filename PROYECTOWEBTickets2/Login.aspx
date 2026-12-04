@@ -13,12 +13,13 @@
 
             <div class="form-group">
                 <label class="form-label">Rol de acceso</label>
-                <asp:DropDownList ID="ddlRoles" runat="server" CssClass="form-control" OnSelectedIndexChanged="ddlRoles_SelectedIndexChanged">
+                <asp:DropDownList ID="ddlRoles" runat="server" CssClass="form-control">
                     <asp:ListItem Text="Selecciona un rol..." Value="0" />
-                    <asp:ListItem Text="Administrador" Value="~/MenuPrincipal.aspx" />
-                    <asp:ListItem Text="Agente" Value="~/MenuPrincipalAgente.aspx" />
-                    <asp:ListItem Text="Cliente" Value="~/MenuPrincipalCliente.aspx" />
-                </asp:DropDownList>
+                    <asp:ListItem Text="Administrador" Value="1" />
+                   <asp:ListItem Text="Agente" Value="2" />
+                   <asp:ListItem Text="Cliente" Value="3" />
+                  </asp:DropDownList>
+
             </div>
 
             <div class="form-group">
@@ -55,7 +56,7 @@
             </div>
 
             <div class="login-links-row">
-                <asp:Button ID="btnRecuperar" runat="server" Text="¿Olvidaste tu contraseña?" CssClass="btn-link-subtle" CausesValidation="false" />
+                <asp:Button ID="btnRecuperar" runat="server" Text="¿Olvidaste tu contraseña?"  OnClick="btnRecuperar_Click1" CssClass="btn-link-subtle" CausesValidation="false" />
             </div>
 
             <div class="form-actions">

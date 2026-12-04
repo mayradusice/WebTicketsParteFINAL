@@ -6,7 +6,7 @@
     <div class="ls-wrapper">
         <div class="ls-card">
 
-            <!-- codigo para la parte de la iquierda -->
+            <!-- ------------------------------------------------>
             <div class="ls-left">
                 <div class="ls-header-left">
                     <div class="ls-logo">▣ Sistem<span>Tickets</span></div>
@@ -26,7 +26,7 @@
                 </div>
             </div>
 
-            <!-- codigo para la parte derecha -->
+            <!----Todo el codigo para la parte derecha------------------------------------------------------------------ -->
             <div class="ls-right">
                 <div class="ls-form-box">
 
@@ -39,9 +39,9 @@
                     <div class="ls-field">
                         <asp:DropDownList ID="ddlRoles" runat="server" CssClass="ls-input">
                             <asp:ListItem Text="Selecciona un rol..." Value="0" />
-                           <asp:ListItem Text="Administrador" Value="~/MenuPrincipal.aspx" />
-                           <asp:ListItem Text="Agente" Value="~/MenuPrincipalAgente.aspx" />
-                          <asp:ListItem Text="Cliente" Value="~/MenuPrincipalCliente.aspx" />
+                             <asp:ListItem Text="Administrador" Value="1" />
+                             <asp:ListItem Text="Agente" Value="2" />
+                             <asp:ListItem Text="Cliente" Value="3" />
                         </asp:DropDownList>
                         <asp:RequiredFieldValidator ID="rfvRoles" runat="server" ControlToValidate="ddlRoles" InitialValue="0"
                             ErrorMessage="* Debes seleccionar un rol" CssClass="ls-error" ValidationGroup="CrearCuenta" Display="Dynamic" />
@@ -166,8 +166,8 @@
 
                    
                     <div class="ls-actions">
-                        <asp:Button ID="btnGuardar" runat="server" Text="GUARDAR" OnClick="btnGuardar_Click"
-                            ValidationGroup="CrearCuenta" CssClass="btn-ls-submit" />
+                        <asp:Button ID="btnRegistrar" runat="server" Text="GUARDAR" CssClass="ls-btn-primary" 
+                              ValidationGroup="CrearCuenta" OnClick="btnRegistrar_Click" />
                         <asp:Button ID="btnVolver" runat="server" Text="VOLVER" OnClick="btnVolver_Click"
                             CausesValidation="false" CssClass="btn-ls-back" />
                         <span class="ls-terms">Al registrarte aceptas nuestras Políticas de Seguridad y términos de uso.</span>
